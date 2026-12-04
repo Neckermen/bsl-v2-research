@@ -1,0 +1,210 @@
+{
+  "block_size": 65536,
+  "modes": [
+    [
+      "identity",
+      1
+    ],
+    [
+      "bits",
+      1
+    ],
+    [
+      "bits",
+      2
+    ],
+    [
+      "bits",
+      4
+    ],
+    [
+      "bits",
+      8
+    ],
+    [
+      "shuffle",
+      2
+    ],
+    [
+      "shuffle",
+      4
+    ],
+    [
+      "shuffle",
+      8
+    ],
+    [
+      "xor",
+      1
+    ],
+    [
+      "xor",
+      2
+    ],
+    [
+      "xor",
+      4
+    ],
+    [
+      "xor",
+      8
+    ],
+    [
+      "worddelta",
+      1
+    ],
+    [
+      "worddelta",
+      2
+    ],
+    [
+      "worddelta",
+      4
+    ],
+    [
+      "worddelta",
+      8
+    ],
+    [
+      "xorbits",
+      1
+    ],
+    [
+      "xorbits",
+      2
+    ],
+    [
+      "xorbits",
+      4
+    ],
+    [
+      "xorbits",
+      8
+    ],
+    [
+      "deltashuffle",
+      2
+    ],
+    [
+      "deltashuffle",
+      4
+    ],
+    [
+      "deltashuffle",
+      8
+    ],
+    [
+      "shuffle",
+      4096
+    ]
+  ],
+  "results": [
+    {
+      "sample": "audio_sample.wav",
+      "source": "Gradio: media_assets/audio/audio_sample.wav",
+      "original": 16136,
+      "sha256": "aef3762a0211afcb761013a7e253dda1c600a2d812133d2ab333efc5a3a5966d",
+      "methods": {
+        "Zstd3": {
+          "bytes": 13982,
+          "encode_ms": 0.56,
+          "decode_ms": 0.067,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 13982,
+          "encode_ms": 16.245,
+          "decode_ms": 0.062,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 13324,
+          "encode_ms": 48.326,
+          "decode_ms": 0.403,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 14031,
+          "encode_ms": 0.202,
+          "decode_ms": 0.097,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 1
+          }
+        },
+        "BSL2": {
+          "bytes": 13527,
+          "encode_ms": 2.331,
+          "decode_ms": 0.109,
+          "exact": true,
+          "modes": {
+            "('bits', 2)": 1
+          }
+        }
+      },
+      "wav": {
+        "channels": 1,
+        "sample_rate": 8000,
+        "sample_width": 2,
+        "frames": 8046
+      }
+    },
+    {
+      "sample": "cantina.wav",
+      "source": "Gradio: media_assets/audio/cantina.wav",
+      "original": 132344,
+      "sha256": "2e5f73001b324e413bdcf658fca5485057c333f4198e51e7e86bb2e772cd0973",
+      "methods": {
+        "Zstd3": {
+          "bytes": 109616,
+          "encode_ms": 0.487,
+          "decode_ms": 0.157,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 109494,
+          "encode_ms": 1.394,
+          "decode_ms": 1.897,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 101168,
+          "encode_ms": 35.684,
+          "decode_ms": 2.917,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 109825,
+          "encode_ms": 0.533,
+          "decode_ms": 0.3,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 3
+          }
+        },
+        "BSL2": {
+          "bytes": 94477,
+          "encode_ms": 15.045,
+          "decode_ms": 1.2,
+          "exact": true,
+          "modes": {
+            "('xorbits', 2)": 2,
+            "('deltashuffle', 2)": 1
+          }
+        }
+      },
+      "wav": {
+        "channels": 1,
+        "sample_rate": 22050,
+        "sample_width": 2,
+        "frames": 66150
+      }
+    }
+  ]
+}
