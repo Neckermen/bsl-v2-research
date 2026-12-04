@@ -1,0 +1,522 @@
+{
+  "block_size": 65536,
+  "modes": [
+    [
+      "identity",
+      1
+    ],
+    [
+      "bits",
+      1
+    ],
+    [
+      "bits",
+      2
+    ],
+    [
+      "bits",
+      4
+    ],
+    [
+      "bits",
+      8
+    ],
+    [
+      "shuffle",
+      2
+    ],
+    [
+      "shuffle",
+      4
+    ],
+    [
+      "shuffle",
+      8
+    ],
+    [
+      "xor",
+      1
+    ],
+    [
+      "xor",
+      2
+    ],
+    [
+      "xor",
+      4
+    ],
+    [
+      "xor",
+      8
+    ],
+    [
+      "worddelta",
+      1
+    ],
+    [
+      "worddelta",
+      2
+    ],
+    [
+      "worddelta",
+      4
+    ],
+    [
+      "worddelta",
+      8
+    ],
+    [
+      "xorbits",
+      1
+    ],
+    [
+      "xorbits",
+      2
+    ],
+    [
+      "xorbits",
+      4
+    ],
+    [
+      "xorbits",
+      8
+    ],
+    [
+      "deltashuffle",
+      2
+    ],
+    [
+      "deltashuffle",
+      4
+    ],
+    [
+      "deltashuffle",
+      8
+    ],
+    [
+      "shuffle",
+      4096
+    ]
+  ],
+  "results": [
+    {
+      "sample": "SQLite PROJ",
+      "source": "PROJ distribution: proj.db",
+      "original": 9359360,
+      "sha256": "8bbb2ea3a88c44383f51e205755c32bff09b8aff7937eca001a1cd519714be60",
+      "methods": {
+        "Zstd3": {
+          "bytes": 1609422,
+          "encode_ms": 70.784,
+          "decode_ms": 10.461,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 1421873,
+          "encode_ms": 153.022,
+          "decode_ms": 6.547,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 1040576,
+          "encode_ms": 2114.049,
+          "decode_ms": 43.296,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 1777821,
+          "encode_ms": 26.679,
+          "decode_ms": 14.583,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 143
+          }
+        },
+        "BSL2": {
+          "bytes": 1653249,
+          "encode_ms": 1183.858,
+          "decode_ms": 21.369,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 110,
+            "('shuffle', 4)": 6,
+            "('shuffle', 4096)": 2,
+            "('shuffle', 2)": 18,
+            "('bits', 1)": 2,
+            "('xorbits', 1)": 1,
+            "('worddelta', 8)": 1,
+            "('deltashuffle', 8)": 2,
+            "('xor', 1)": 1
+          }
+        }
+      }
+    },
+    {
+      "sample": "CSV Diamonds",
+      "source": "plotnine: data/diamonds.csv",
+      "original": 2772143,
+      "sha256": "9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4",
+      "methods": {
+        "Zstd3": {
+          "bytes": 681852,
+          "encode_ms": 9.963,
+          "decode_ms": 3.114,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 564771,
+          "encode_ms": 55.851,
+          "decode_ms": 2.216,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 445188,
+          "encode_ms": 1135.447,
+          "decode_ms": 17.283,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 691905,
+          "encode_ms": 12.899,
+          "decode_ms": 6.299,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 43
+          }
+        },
+        "BSL2": {
+          "bytes": 691905,
+          "encode_ms": 423.568,
+          "decode_ms": 5.561,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 43
+          }
+        }
+      }
+    },
+    {
+      "sample": "WAV Sax",
+      "source": "Gradio: media_assets/audio/sax.wav",
+      "original": 1536044,
+      "sha256": "12ee32c66257e1c98ed0f2f7b708a1eab638ec09f4c69dda3ec1d78047a7be4d",
+      "methods": {
+        "Zstd3": {
+          "bytes": 1410738,
+          "encode_ms": 4.382,
+          "decode_ms": 1.443,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 1414515,
+          "encode_ms": 9.211,
+          "decode_ms": 0.76,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 1292972,
+          "encode_ms": 303.041,
+          "decode_ms": 32.869,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 1421257,
+          "encode_ms": 4.188,
+          "decode_ms": 2.201,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 16,
+            "raw": 8
+          }
+        },
+        "BSL2": {
+          "bytes": 920279,
+          "encode_ms": 155.647,
+          "decode_ms": 6.879,
+          "exact": true,
+          "modes": {
+            "('deltashuffle', 2)": 24
+          }
+        },
+        "FLAC8": {
+          "bytes": 645287,
+          "encode_ms": 26.931,
+          "decode_ms": 10.499,
+          "pcm_exact": true,
+          "verification_scope": "decoded PCM samples only; original WAV container identity not established"
+        }
+      }
+    },
+    {
+      "sample": "WAV Recording",
+      "source": "Gradio: media_assets/audio/recording1.wav",
+      "original": 639020,
+      "sha256": "1d087876795ff2bc8b6e1a872eb9a9b2cca44db1866e9c9fa00df5a2556919ff",
+      "methods": {
+        "Zstd3": {
+          "bytes": 401569,
+          "encode_ms": 3.22,
+          "decode_ms": 0.688,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 388364,
+          "encode_ms": 9.971,
+          "decode_ms": 0.577,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 196272,
+          "encode_ms": 95.219,
+          "decode_ms": 8.335,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 424863,
+          "encode_ms": 2.828,
+          "decode_ms": 1.116,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 9,
+            "raw": 1
+          }
+        },
+        "BSL2": {
+          "bytes": 163630,
+          "encode_ms": 77.777,
+          "decode_ms": 3.843,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 1,
+            "('xorbits', 4)": 1,
+            "('deltashuffle', 2)": 6,
+            "('shuffle', 4)": 2
+          }
+        },
+        "FLAC8": {
+          "bytes": 87348,
+          "encode_ms": 14.578,
+          "decode_ms": 4.787,
+          "pcm_exact": true,
+          "verification_scope": "decoded PCM samples only; original WAV container identity not established"
+        }
+      }
+    },
+    {
+      "sample": "PNG Astronaut",
+      "source": "scikit-image: data/astronaut.png",
+      "original": 791555,
+      "sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "methods": {
+        "Zstd3": {
+          "bytes": 442019,
+          "encode_ms": 4.505,
+          "decode_ms": 0.826,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 432407,
+          "encode_ms": 13.887,
+          "decode_ms": 0.857,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 410112,
+          "encode_ms": 176.171,
+          "decode_ms": 11.734,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 437675,
+          "encode_ms": 4.439,
+          "decode_ms": 1.442,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 13
+          }
+        },
+        "BSL2": {
+          "bytes": 424805,
+          "encode_ms": 117.724,
+          "decode_ms": 3.397,
+          "exact": true,
+          "modes": {
+            "('shuffle', 2)": 1,
+            "('worddelta', 1)": 11,
+            "('identity', 1)": 1
+          }
+        }
+      }
+    },
+    {
+      "sample": "ELF Bash",
+      "source": "GNU Bash: Linux executable",
+      "original": 1298416,
+      "sha256": "223fe8564b60636bc738b6178d3ba9a50ef7d791266b0efae6363bb716e4c47f",
+      "methods": {
+        "Zstd3": {
+          "bytes": 649683,
+          "encode_ms": 6.196,
+          "decode_ms": 2.256,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 614392,
+          "encode_ms": 22.005,
+          "decode_ms": 1.393,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 523196,
+          "encode_ms": 309.533,
+          "decode_ms": 15.54,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 670105,
+          "encode_ms": 6.512,
+          "decode_ms": 2.622,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 20
+          }
+        },
+        "BSL2": {
+          "bytes": 657450,
+          "encode_ms": 172.786,
+          "decode_ms": 3.539,
+          "exact": true,
+          "modes": {
+            "('shuffle', 8)": 2,
+            "('identity', 1)": 15,
+            "('shuffle', 4)": 2,
+            "('shuffle', 2)": 1
+          }
+        }
+      }
+    },
+    {
+      "sample": "Python pandas",
+      "source": "pandas: core/frame.py",
+      "original": 447104,
+      "sha256": "9b813159606b62af03bfe76a7089da282d2d6091f308cf2f4d90dd0661a01105",
+      "methods": {
+        "Zstd3": {
+          "bytes": 106087,
+          "encode_ms": 1.504,
+          "decode_ms": 0.423,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 93543,
+          "encode_ms": 7.266,
+          "decode_ms": 0.349,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 83908,
+          "encode_ms": 97.161,
+          "decode_ms": 2.31,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 117350,
+          "encode_ms": 2.052,
+          "decode_ms": 0.806,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 7
+          }
+        },
+        "BSL2": {
+          "bytes": 117350,
+          "encode_ms": 64.377,
+          "decode_ms": 0.794,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 7
+          }
+        }
+      }
+    },
+    {
+      "sample": "PDF UFRJ",
+      "source": "Rafael Pinaud Laufer, Rastreamento de Pacotes IP contra Ataques de Negação de Serviço (2005), locally supplied PDF",
+      "original": 438407,
+      "sha256": "5185b61a2b242de826286498569670de70e0cfe75fe5aa24e4e467855537a84f",
+      "methods": {
+        "Zstd3": {
+          "bytes": 352676,
+          "encode_ms": 0.961,
+          "decode_ms": 0.137,
+          "exact": true,
+          "modes": {}
+        },
+        "Zstd9": {
+          "bytes": 348338,
+          "encode_ms": 3.533,
+          "decode_ms": 0.112,
+          "exact": true,
+          "modes": {}
+        },
+        "XZ6": {
+          "bytes": 346408,
+          "encode_ms": 72.81,
+          "decode_ms": 7.592,
+          "exact": true,
+          "modes": {}
+        },
+        "Block-Zstd3": {
+          "bytes": 355164,
+          "encode_ms": 1.338,
+          "decode_ms": 0.57,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 7
+          }
+        },
+        "BSL2": {
+          "bytes": 355164,
+          "encode_ms": 49.587,
+          "decode_ms": 0.542,
+          "exact": true,
+          "modes": {
+            "('identity', 1)": 7
+          }
+        }
+      }
+    }
+  ],
+  "sqlite_validation": {
+    "quick_check": "ok",
+    "projected_crs_rows": 10201,
+    "exact": true
+  },
+  "notes": [
+    "Historical measurements retained from the original experiment; local paths removed.",
+    "FLAC results verify PCM only, not full WAV bytes.",
+    "No source sample files are redistributed.",
+    "The codec selects reversible block transforms, not independently discovered per-bit rules."
+  ]
+}
