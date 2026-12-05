@@ -89,3 +89,15 @@ Evaluate larger held-out corpora, compare equal integrity guarantees, repeat tim
 Research prototype, not a production release or peer-reviewed paper. No software license has been selected yet.
 
 Follow-up runtime: Python 3.13.5, NumPy 2.3.5, libzstd 1.5.7, Linux x86_64.
+
+## Audio research update — experiments 003–004
+
+The original BSL v2 implementation and benchmark remain available unchanged. Two specialized PCM16 WAV research variants are now included:
+
+- [BSA2 — adaptive sample/channel prediction](bsl_audio.py)
+- [BSA3 — fixed-point recurrence and periodic prediction](bsl_audio_final.py)
+- [Research note, mathematical references, and limitations](AUDIO_RESEARCH.md)
+- [Six-file benchmark measurements](audio_study_results.json)
+- [Reproduction script](benchmark_audio.py)
+
+On the six real audio files, BSA3 achieved 1,214,697 bytes versus 1,350,153 for BSA2, 1,746,068 for BSL v2, and 1,151,301 for FLAC -8. Every WAV was reconstructed byte-for-byte. The specialized FLAC baseline remained smaller on every sample. These are exploratory results on a small reused corpus, not a claim of codec superiority.
