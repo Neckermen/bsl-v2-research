@@ -101,3 +101,7 @@ The original BSL v2 implementation and benchmark remain available unchanged. Two
 - [Reproduction script](benchmark_audio.py)
 
 On the six real audio files, BSA3 achieved 1,214,697 bytes versus 1,350,153 for BSA2, 1,746,068 for BSL v2, and 1,151,301 for FLAC -8. Every WAV was reconstructed byte-for-byte. The specialized FLAC baseline remained smaller on every sample. These are exploratory results on a small reused corpus, not a claim of codec superiority.
+
+## BSL3 research update
+
+A separate [BSL3 streaming prototype](bsl3.py) now evaluates 1 MiB macroblocks, higher-order modular differences and optional nested BSL2 blocks. See [the experimental report](BSL3_RESEARCH.md), [benchmark runner](bench_bsl3.py), and [unit tests](test_bsl3.py). Original BSL2 and audio formats are unchanged. The new format remains experimental; it is not a universal compression breakthrough.
